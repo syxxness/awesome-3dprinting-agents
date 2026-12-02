@@ -33,15 +33,6 @@ A shortlist of tools, MCP servers, and reference docs for agents that work with 
 | [Kiln](https://github.com/codeofaxel/Kiln) | CLI and MCP | Evaluate an integrated workflow for model generation, slicing, and printer control. Check the supported printer list before setup. |
 | [mcp-printer](https://github.com/Villocity-Labs/mcp-printer) | MCP | Connect a local MCP client to an OctoPrint or Moonraker host. |
 
-## Resources
-
-- [Printables](https://www.printables.com/) has downloadable models. Check each model’s license and record its source when reusing it.
-- [3MF Consortium implementation](https://github.com/3MFConsortium/lib3mf) links to the format specification and the extensions implemented by the library.
-
-## Projects to investigate
-
-The projects below came from an initial discovery pass and have not been independently checked for current status, capabilities, license, or compatibility. They are leads for review, not recommendations or verified entries. Add the canonical project or documentation link and confirm the details before moving an item into the main lists. A ★ marks items the discovery notes considered especially relevant to a Bambu, OrcaSlicer, Bambuddy, OpenSCAD, and self-hosted workflow; it is not a quality rating. The Interface column is inferred from names and descriptions. Kiln, mcp-3D-printer-server, and mcp-printer are already in the main tables above.
-
 ### Printer control and print farm management
 
 | Tool | Interface | Use it for |
