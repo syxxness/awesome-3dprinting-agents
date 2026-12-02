@@ -1,4 +1,4 @@
-# Awesome LLM 3D Print
+# Awesome 3D Printing Agents
 
 A shortlist of tools, MCP servers, and reference docs for agents that work with printable models, slicers, and printers. The initial list focuses on filament printing. Capabilities are based on project documentation and have yet to be tested in this repo.
 
